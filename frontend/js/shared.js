@@ -9,7 +9,7 @@
    * Deployed Render backend service URL.
    * Replace this single placeholder with your live Render Web Service URL before deploying.
    */
-  const DEPLOYED_API_URL = 'https://YOUR-RENDER-BACKEND-URL.onrender.com';
+  const DEPLOYED_API_URL = 'https://ephemeral-secret-vault-api.onrender.com';
 
   /**
    * Resolve the Go backend base URL.
