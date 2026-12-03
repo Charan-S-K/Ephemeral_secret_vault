@@ -1,0 +1,20 @@
+# Environment & secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Go build binaries and test artifacts
+/app
+/cipher
+*.exe
+*.out
+*.test
+*.prof
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+tmp/
